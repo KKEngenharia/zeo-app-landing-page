@@ -1,0 +1,13 @@
+# Token e dados sensíveis
+Token Figma.txt
+figma_data.json
+
+# Scripts internos de extração do Figma
+*.ps1
+
+# Configurações locais do Claude
+.claude/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
